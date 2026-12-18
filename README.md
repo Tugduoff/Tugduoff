@@ -1,18 +1,15 @@
 ### Hi, I'm Tugdual 👋
 
-4th-year Epitech student, on exchange in Jönköping, Sweden until June 2026.
-Building web & software projects as a freelancer on the side.
+Full-stack & mobile engineer, 5th year at Epitech (Paris), UX Design exchange year at Jönköping University (Sweden).
 
-**Catch me at Viva Tech 2026** 🎟️
+**Stack** — TypeScript · React · React Native / Expo · Node.js (NestJS, ElysiaJS) · PostgreSQL · AWS · Terraform · Playwright · Maestro
 
-**Tech I work with** — TypeScript · JavaScript · Vue · Node.js · Python · CSS
+**Now**
+- Developer intern at [Skaleet](https://www.skaleet.com) (core-banking SaaS): web & mobile apps, identity / KYC endpoints, an AI code → Figma → tests framework, and the mobile E2E study that brought Maestro in.
+- Mobile lead on [Sumfleet](https://beta.sumfleet.com), a fleet-management platform live in production (Expo, ElysiaJS, Prisma).
 
-**Currently** — Building Sumfleet, a fleet management platform for companies
-([site](https://beta.sumfleet.com) · [LinkedIn](https://www.linkedin.com/company/sumfleet/)).
+**Open to** — a full-time role from **March 2027** in Paris: 6-month CDD, then CDI. Full-stack or mobile, product teams.
 
-**Looking for an internship** — fullstack & DevOps with a UX focus.
-Part-time (Mon–Wed) from mid-September 2026 to end of February 2027,
-then full-time from March 2027.
+**Pinned** — [qui de nous ?](https://github.com/Tugduoff/quidenous) (Rust + Expo, live) · [React Native banking test](https://github.com/Tugduoff/skaleet-frontend-technical-test) · [R-Type](https://github.com/Tugduoff/RType) (C++ multiplayer) · [Gomoku AI](https://github.com/Tugduoff/GomokuAI)
 
-**Reach me** — [LinkedIn](https://www.linkedin.com/in/tugdual-de-reviers) ·
-[derevierst@gmail.com](mailto:derevierst@gmail.com)
+**Reach me** — [LinkedIn](https://www.linkedin.com/in/tugdual-de-reviers) · [Portfolio](https://tugdual-portfolio.netlify.app) · [derevierst@gmail.com](mailto:derevierst@gmail.com)
